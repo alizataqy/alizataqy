@@ -1,18 +1,23 @@
 <div align="center">
 
-# Hi, I'm Taqy 👋
+# Hi, I'm Taqi 👋
 
-**Backend-focused software engineer building reliable APIs and useful products.**
+**Backend engineer. DevOps enthusiast. Professional deploy-and-pray survivor.**
 
-PHP · Go · TypeScript · JavaScript
+`PHP` · `Go` · `TypeScript` · `JavaScript` · `Docker` · `Kubernetes` · `Terraform`
 
 </div>
 
 ## About
 
-I enjoy designing dependable backend systems and bringing ideas to life through full-stack applications. My day-to-day toolkit includes PHP and Go, with TypeScript and Next.js for product-facing work. I also enjoy taking applications from development to production and exploring the DevOps practices behind reliable deployments.
+I build APIs, occasionally argue with YAML, and automate things so my future self can blame CI/CD instead of me.
 
-Currently sharpening my skills in **system design, API security, and performance optimization**.
+My laptop has more containers than my kitchen, and every deployment starts with: "This should be fine."
+
+- Turning coffee into reliable backend services ☕
+- Building full-stack products that don't break at 2 AM
+- Making infrastructure as code because clicking 47 cloud buttons is not a personality
+- Keeping the Kubernetes cluster alive while it questions my life choices
 
 ## Tech I work with
 
@@ -23,14 +28,30 @@ Currently sharpening my skills in **system design, API security, and performance
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
 ## Selected projects
 
-- **[Ceban Pertama](https://github.com/alizataqy/cebanpertama)** — A bill-splitting app for sharing itemized expenses with a group.
-- **[Mark It](https://github.com/alizataqy/mark-it)** — A lightweight Chrome extension for bookmarking YouTube timestamps and tracking watch time.
-- **[watchme.log](https://github.com/alizataqy/watchme.log)** — [Try the live app](https://watchme-log.vercel.app/).
+- **[Ceban Pertama](https://github.com/alizataqy/cebanpertama)** — Split bills without friendships ending.
+- **[Mark It](https://github.com/alizataqy/mark-it)** — Bookmark YouTube timestamps because rewinding is too mainstream.
+- **[watchme.log](https://github.com/alizataqy/watchme.log)** — [Try the live app](https://watchme-log.vercel.app/). Yes, it logs watching things. No, it is not judging.
+
+## Current status
+
+```text
+$ kubectl get motivation
+NAME          STATUS
+shipping      Running
+sleeping      CrashLoopBackOff
+coffee        1/1 Ready
+```
 
 ---
 
-*Thanks for stopping by — feel free to explore my repositories.*
+*It works on my machine — and now in a container, so it has nowhere to hide.*
