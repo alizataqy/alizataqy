@@ -12,12 +12,8 @@
 
 I'm a backend-focused software engineer who enjoys turning complex problems into reliable, maintainable systems. I work across API development, application infrastructure, containers, and cloud deployments, with a focus on clean architecture and dependable delivery.
 
-I like automating the boring parts, measuring before optimizing, and making infrastructure reproducible. My current idea of a smooth deployment is: everything is in code, CI has my back, and the only surprise is a pleasant one.
+I like automating the boring parts, measuring before optimizing, and making infrastructure reproducible. My current idea of a smooth deployment is: everything is in code, CI has my back, and the only surprise is a pleasant one. I build practical backend services and full-stack products, design dependable deployment workflows, and enjoy working with Docker, Kubernetes, Terraform, AWS, Linux, and GitHub Actions—all with the goal of making infrastructure less dramatic than a Kubernetes `CrashLoopBackOff`.
 
-- Building practical backend services and full-stack products
-- Designing deployment workflows that are consistent and easy to recover
-- Working with Docker, Kubernetes, Terraform, AWS, Linux, and GitHub Actions
-- Trying to make infrastructure less dramatic than a Kubernetes `CrashLoopBackOff`
 
 ## Tech I work with
 
