@@ -10,7 +10,7 @@ PHP · Go · TypeScript · JavaScript
 
 ## About
 
-I enjoy designing dependable backend systems and bringing ideas to life through full-stack applications. My day-to-day toolkit includes PHP and Go, with TypeScript and Next.js for product-facing work.
+I enjoy designing dependable backend systems and bringing ideas to life through full-stack applications. My day-to-day toolkit includes PHP and Go, with TypeScript and Next.js for product-facing work. I also enjoy taking applications from development to production and exploring the DevOps practices behind reliable deployments.
 
 Currently sharpening my skills in **system design, API security, and performance optimization**.
 
