@@ -4,7 +4,6 @@
 
 **Backend Engineer · DevOps Enthusiast · Calm in the Chaos**
 
-`PHP` · `Go` · `TypeScript` · `JavaScript` · `Docker` · `Kubernetes` · `Terraform` · `AWS` · `GitHub Actions`
 
 </div>
 
