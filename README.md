@@ -2,7 +2,7 @@
 
 # Hi, I'm Taqi 👋
 
-**Backend engineer. DevOps enthusiast. Professional deploy-and-pray survivor.**
+**Backend Engineer · DevOps Enthusiast · Calm in the Chaos**
 
 `PHP` · `Go` · `TypeScript` · `JavaScript` · `Docker` · `Kubernetes` · `Terraform` · `AWS` · `GitHub Actions`
 
@@ -10,14 +10,14 @@
 
 ## About
 
-I build APIs, occasionally argue with YAML, and automate things so my future self can blame CI/CD instead of me.
+I'm a backend-focused software engineer who enjoys turning complex problems into reliable, maintainable systems. I work across API development, application infrastructure, containers, and cloud deployments, with a focus on clean architecture and dependable delivery.
 
-My laptop has more containers than my kitchen, and every deployment starts with: "This should be fine."
+I like automating the boring parts, measuring before optimizing, and making infrastructure reproducible. My current idea of a smooth deployment is: everything is in code, CI has my back, and the only surprise is a pleasant one.
 
-- Turning coffee into reliable backend services ☕
-- Building full-stack products that don't break at 2 AM
-- Making infrastructure as code because clicking 47 cloud buttons is not a personality
-- Keeping the Kubernetes cluster alive while it questions my life choices
+- Building practical backend services and full-stack products
+- Designing deployment workflows that are consistent and easy to recover
+- Working with Docker, Kubernetes, Terraform, AWS, Linux, and GitHub Actions
+- Trying to make infrastructure less dramatic than a Kubernetes `CrashLoopBackOff`
 
 ## Tech I work with
 
