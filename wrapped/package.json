@@ -1,0 +1,12 @@
+{
+  "name": "github-wrapped",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node generate.mjs",
+    "demo": "node generate.mjs --demo"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}
